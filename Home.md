@@ -4,7 +4,7 @@
 
 pytrainer is a desktop application for logging and graphing sporting excursions such as running or cycling sessions. Data can be imported from GPS devices or input manually.
 
-Supported devices include Garmin ForeRunnner 205, 305 and 405 and any other devices that generate GPX files.
+Supported devices include Garmin ForeRunnner 205, 305 and 405 and any other devices that generate [GPX](http://www.topografix.com/gpx.asp) files.
 
 ## Installing
 
@@ -12,7 +12,7 @@ pytrainer may be available in your distribution's package repositories. If not, 
 
 ## Support
 
-If you encounter a problem with pytrainer, please let us know so we can fix and improve things. You can either send a support request to the developers mail list (pytrainer-devel@lists.sourceforge.net ), or create a [ticket](https://github.com/pytrainer/pytrainer/issues). You may also want to check the FAQ.
+If you encounter a problem with pytrainer, please let us know so we can fix and improve things. You can either send a support request to the developers mail list (pytrainer-devel@lists.sourceforge.net ), or create a [ticket](https://github.com/pytrainer/pytrainer/issues). You may also want to check the [FAQ](https://github.com/pytrainer/pytrainer/wiki/FAQ).
 
 When logging issues it is often helpful to:
 
@@ -26,9 +26,9 @@ pytrainer source code is hosted on GitHub: https://github.com/pytrainer.
 
 ## Contributing
 
-If you are contributing features or bug fixes to pytrainer then please read the Development Guide.
+If you are contributing features or bug fixes to pytrainer then please read the [Development Guide](https://github.com/pytrainer/pytrainer/wiki/DevGuide).
 
-If you want to help with localization then please read the Localization Guide.
+If you want to help with localization then please read the [Localization Guide](https://github.com/pytrainer/pytrainer/wiki/LocGuide).
 
 ##License
 
