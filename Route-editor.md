@@ -105,3 +105,7 @@ The route editor widget will be implemented using an embedded web renderer to lo
 1. Add saved route selection to add/edit record dialog.
 1. Implement favourite routes.
 1. Delete redundant waypoints code.
+
+### Contributions
+
+Arnd added a python script to detect similar tracks from different gpx files: [similar2.py](http://www.deif.org/pytrainer/similar2.py)
