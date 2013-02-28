@@ -2,9 +2,9 @@
 
 ## About pytrainer
 
-pytrainer is a desktop application for logging and graphing sporting excursions such as running or cycling sessions. Data can be imported from GPS devices or input manually.
+pytrainer is a desktop application for logging and graphing sporting excursions such as running or cycling sessions. Data can be imported from GPS devices, files or input manually.
 
-Supported devices include Garmin ForeRunnner 205, 305 and 405 and any other devices that generate [GPX](http://www.topografix.com/gpx.asp) files.
+Currently pytrainer supports [GPX](http://www.topografix.com/gpx.asp), [TCX](http://developer.garmin.com/schemas/tcx/v2/) and [FIT](http://www.thisisant.com/resources/fit) files. Please check the list of [supported devices](https://github.com/pytrainer/pytrainer/wiki/Supported-devices) 
 
 ## Installing
 
