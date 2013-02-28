@@ -1,8 +1,8 @@
 Device name | File format | Supported | Notes
 :---|:---:|:---:|:---:
-Garmin Forerunner 205 | TCXv1 | YES |  
-Garmin Forerunner 305 | TCXv2 | YES |
-Garmin Forerunner 405 | TCXv2 | YES |
+Garmin Forerunner 205 | [TCX](http://developer.garmin.com/schemas/tcx/v2/) | YES |  
+Garmin Forerunner 305 | [TCX](http://developer.garmin.com/schemas/tcx/v2/) | YES |
+Garmin Forerunner 405 | [TCX](http://developer.garmin.com/schemas/tcx/v2/) | YES |
 Garmin Forerunner 210 | [FIT](http://thisisant.com/pages/ant/fit-license) | YES | Via file import
 Garmin Forerunner 310XT | [FIT](http://thisisant.com/pages/ant/fit-license) | YES | Via file import
 Garmin Forerunner 610 | [FIT](http://thisisant.com/pages/ant/fit-license) | YES | Via file import
