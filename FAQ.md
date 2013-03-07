@@ -38,7 +38,7 @@ You can either send this information to the developers mail list (pytrainer-deve
 
 * How can I get working [garmintools](http://code.google.com/p/garmintools/) version?
 
-It is already available on most popular GNU/Linux distributions (debian, fedora), but you can always download source code and install yourself. 
+It is already available on most popular GNU/Linux distributions (debian, fedora) but you can always download source code and install yourself. 
 
 * How can I get working [GPSBabel](http://www.gpsbabel.org) version? 
 
@@ -62,6 +62,14 @@ Currently both [MySQL](http://www.mysql.com/) and [SQLite](http://www.sqlite.org
 
 Please check our [supported devices entry](https://github.com/pytrainer/pytrainer/wiki/Supported-devices).
 
-* Only "Manual" appears as trigger method when importing activities from FIT files, why?
+* How can I import activities from newest Garmin Forerunner devices?
+
+Those devices store activities in FIT files and when plugged to your computer, they are available under following path (Garmin Forerunner 210):
+
+`/run/media/<username>/GARMIN/Garmin/Activities`
+
+In pytrainer: `File` -> `Import`. Then select `Import from file` tab and click on the `Add` button to launch file selection window. It is possible to select multiple files.
+
+* Only `Manual` appears as trigger method when importing activities from FIT files, why?
 
 It seems that [FIT files format](http://www.thisisant.com/resources/fit) does not use "TriggerMethod" element in "Lap" type, so value is set to "Manual".
