@@ -2,7 +2,7 @@
 
 ### Is there a package available for my XYZ GNU/Linux distribution?
 
-We don't provide binaries but source code, either via [GitHub](https://github.com/pytrainer/pytrainer) or [tarball file](http://sourceforge.net/projects/pytrainer/files/). Nevertheless some people do take care about building packages for some popular GNU/Linux distributions:
+We don't provide binaries but source code, either via [GitHub](https://github.com/pytrainer/pytrainer) or [tarball file](https://github.com/pytrainer/pytrainer/tags). Nevertheless some people do take care about building packages for some popular GNU/Linux distributions:
 * Debian: http://packages.debian.org/search?keywords=pytrainer
 * Ubuntu: https://launchpad.net/ubuntu/+source/pytrainer
 * Fedora: https://admin.fedoraproject.org/pkgdb/packages/name/pytrainer 
@@ -15,7 +15,7 @@ We don't have any evidence yet, but it might be. Please check following tutorial
 
 ### How do I install pytrainer to a different location?
 
-* You will need download the [tarball file](http://sourceforge.net/projects/pytrainer/files/) or [git source](https://github.com/pytrainer/pytrainer)
+* You will need download the [tarball file](https://github.com/pytrainer/pytrainer) or [git source](https://github.com/pytrainer/pytrainer)
 * Extract the source files and change to the pytrainer directory (the one with `setup.py` in it)
 * Install with `python setup.py install --prefix /location/to/install/pytrainer` 
 
@@ -55,3 +55,13 @@ Currently both [MySQL](http://www.mysql.com/) and [SQLite](http://www.sqlite.org
 * Pytrainer can't connect to USB port
 
 * I retrieve nothing from device attached to USB port 
+
+## Importing activities
+
+* Can pytrainer retrieve activities from my device X?
+
+Please check our [supported devices entry](https://github.com/pytrainer/pytrainer/wiki/Supported-devices).
+
+* Only "Manual" appears as trigger method when importing activities from FIT files, why?
+
+It seems that [FIT files format](http://www.thisisant.com/resources/fit) does not use "TriggerMethod" element in "Lap" type, so value is set to "Manual".
