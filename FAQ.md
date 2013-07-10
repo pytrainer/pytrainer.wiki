@@ -17,7 +17,30 @@ We don't have any evidence yet, but it might be. Please check following tutorial
 
 * You will need download the [tarball file](https://github.com/pytrainer/pytrainer) or [git source](https://github.com/pytrainer/pytrainer)
 * Extract the source files and change to the pytrainer directory (the one with `setup.py` in it)
-* Install with `python setup.py install --prefix /location/to/install/pytrainer` 
+* Install with `python setup.py install --prefix /location/to/install/pytrainer`
+
+### How do I uninstall pytrainer?
+
+Unfortunately [there is no uninstall method available yet](http://bugs.python.org/issue4673), so you have to remove files (and directories) manually. Location may change depending on the GNU/Linux distribution you use, but on Fedora 19, here you are the following files (after inspecting setup.py file):
+
+* Directories:
+
+    Packages/modules -> `/usr/lib/python<python_version>/site-packages/pytrainer`
+
+    Data files -> `/usr/share/pytrainer`
+
+    User configuration -> `$HOME/.pytrainer`
+
+* Files:
+
+    Executable script -> `/usr/bin/pytrainer`
+
+    Desktop entry -> `/usr/share/applications/pytrainer.desktop`
+
+    Pixmap file -> `/usr/share/pixmaps/pytrainer.png`
+
+    Egg file -> `/usr/lib/python<python_version>/site-packages/pytrainer-<pytrainer_version>_dev-py<python_version>.egg-info`
+
 
 ## Problems
 
