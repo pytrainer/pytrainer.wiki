@@ -73,6 +73,20 @@ Actually you don't need it. What is necessary to embed [GMaps](https://maps.goog
 
 Currently both [MySQL](http://www.mysql.com/) and [SQLite](http://www.sqlite.org) are supported, but latter one is preferred. 
 
+## Python version
+
+Pytrainer is (as 2014/10/07) a Python 2.x application, so when trying to execute on Python 3.x some [unexpected errors may show up](https://github.com/pytrainer/pytrainer/issues/41) :
+
+```python
+$ pytrainer -i
+  File "/usr/bin/pytrainer", line 84
+    print "data_path: " + data_path
+                      ^
+SyntaxError: invalid syntax
+```
+
+So please [check which python version is selected](http://stackoverflow.com/questions/3877126/running-multiple-python-version) on your system or [force it in shebang](http://stackoverflow.com/questions/2429511/why-do-people-write-usr-bin-env-python-on-the-first-line-of-a-python-script).
+
 ## Connectivity
 
 * Pytrainer can't connect to USB port
