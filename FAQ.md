@@ -13,35 +13,6 @@ We don't have any evidence yet, but it might be. Please check following tutorial
 * Windows: py2exe
 * Mac OS: Python on Mac 
 
-### How do I install pytrainer to a different location?
-
-* You will need download the [tarball file](https://github.com/pytrainer/pytrainer) or [git source](https://github.com/pytrainer/pytrainer)
-* Extract the source files and change to the pytrainer directory (the one with `setup.py` in it)
-* Install with `python setup.py install --prefix /location/to/install/pytrainer`
-
-### How do I uninstall pytrainer?
-
-Unfortunately [there is no uninstall method available yet](http://bugs.python.org/issue4673), so you have to remove files (and directories) manually. Location may change depending on the GNU/Linux distribution you use, but on Fedora 19, here you are the following files (after inspecting setup.py file):
-
-* Directories:
-
-    Packages/modules -> `/usr/lib/python<python_version>/site-packages/pytrainer`
-
-    Data files -> `/usr/share/pytrainer`
-
-    User configuration -> `$HOME/.pytrainer`
-
-* Files:
-
-    Executable script -> `/usr/bin/pytrainer`
-
-    Desktop entry -> `/usr/share/applications/pytrainer.desktop`
-
-    Pixmap file -> `/usr/share/pixmaps/pytrainer.png`
-
-    Egg file -> `/usr/lib/python<python_version>/site-packages/pytrainer-<pytrainer_version>_dev-py<python_version>.egg-info`
-
-
 ## Problems
 
 ### It doesn't work, what should I do?
@@ -65,27 +36,13 @@ It is already available on most popular GNU/Linux distributions (debian, fedora)
 
 * How can I get working [GPSBabel](http://www.gpsbabel.org) version? 
 
-* Why do I need Firefox installed?
-
-Actually you don't need it. What is necessary to embed [GMaps](https://maps.google.com) or [OSM](http://www.openstreetmap.org) in pytrainer is [XULRunner](https://developer.mozilla.org/en/XULRunner)
-
 * Which database does pytrainer use?
 
-Currently both [MySQL](http://www.mysql.com/) and [SQLite](http://www.sqlite.org) are supported, but latter one is preferred. 
+Currently [Postgresql](https://www.postgresql.org/), [MySQL](http://www.mysql.com/) and [SQLite](http://www.sqlite.org) are supported (and tested by the CI system). Some other databases supported by SQLAlchemy may also work, but aren't officially supported.
 
 ## Python version
 
-Pytrainer is (as 2014/10/07) a Python 2.x application, so when trying to execute on Python 3.x some [unexpected errors may show up](https://github.com/pytrainer/pytrainer/issues/41) :
-
-```python
-$ pytrainer -i
-  File "/usr/bin/pytrainer", line 84
-    print "data_path: " + data_path
-                      ^
-SyntaxError: invalid syntax
-```
-
-So please [check which python version is selected](http://stackoverflow.com/questions/3877126/running-multiple-python-version) on your system or [force it in shebang](http://stackoverflow.com/questions/2429511/why-do-people-write-usr-bin-env-python-on-the-first-line-of-a-python-script).
+Since version 2.0.0 Pytrainer is a Python 3 application. Support for Python 2 has in practice been dropped since.
 
 ## Connectivity
 
